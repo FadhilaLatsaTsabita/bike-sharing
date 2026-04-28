@@ -10,7 +10,9 @@ layout="wide"
 
 @st.cache_data
 def load_data():
-    return pd.read_csv("main_data.csv")
+    BASE_DIR = os.path.dirname(__file__)
+    path = os.path.join(BASE_DIR,"main_data.csv")
+    return pd.read_csv(path)
 
 df=load_data()
 
